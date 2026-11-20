@@ -8,6 +8,7 @@
 .legacy-giving-tabs a{text-align:center;color:#e3c48d;text-decoration:none;padding:.85rem .4rem;border-radius:.5rem;font-weight:650;font-size:1rem}
 .legacy-giving-tabs a.active{background:#e8bf75;color:#211705}
 .legacy-giving-content{padding-top:2rem}
+.legacy-giving-success{text-align:center}
 .legacy-giving-content h1{font:400 clamp(2rem,7vw,2.75rem)/1.12 Georgia,serif;letter-spacing:-.025em;margin:0 0 .85rem;color:#f4d495}
 .legacy-giving-content>p{margin:0 0 1.75rem;color:#c9c1b5;font-size:1rem;line-height:1.6}
 .legacy-bank-card{background:#16130e;border:1px solid #4f4029;border-radius:1rem;padding:.25rem 1.25rem;margin:0 0 2rem}
