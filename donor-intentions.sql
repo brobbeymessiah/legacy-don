@@ -5,8 +5,7 @@ create table if not exists public.donor_intentions (
   intended_amount numeric(12,2) not null check (intended_amount > 0),
   currency text not null check (currency in ('GHS', 'USD', 'GBP')),
   phone text check (length(phone) <= 40),
-  email text check (length(email) <= 254),
-  check (nullif(trim(phone), '') is not null or nullif(trim(email), '') is not null)
+  email text check (length(email) <= 254)
 );
 alter table public.donor_intentions enable row level security;
 revoke all on public.donor_intentions from anon, authenticated;
