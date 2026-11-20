@@ -146,9 +146,9 @@ function DonorForm() {
             </div>
           </div>
           <label htmlFor="legacy-phone">Phone number</label>
-          <input id="legacy-phone" name="phone" type="tel" autoComplete="tel" maxLength={40} aria-describedby="legacy-contact-help" />
+          <input id="legacy-phone" name="phone" type="tel" autoComplete="tel" maxLength={40} />
           <label htmlFor="legacy-email">Email address</label>
-          <input id="legacy-email" name="email" type="email" autoComplete="email" maxLength={254} aria-describedby="legacy-contact-help" />
+          <input id="legacy-email" name="email" type="email" autoComplete="email" maxLength={254} />
           <p className="legacy-field-help">We will use these details to record and follow up on your intended gift.</p>
           {error && <p className="legacy-form-error" role="alert">{error}</p>}
           <button className="legacy-giving-button" type="submit" disabled={!ready || status === 'sending'}>
