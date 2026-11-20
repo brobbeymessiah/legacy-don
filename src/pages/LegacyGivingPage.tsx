@@ -92,14 +92,7 @@ function DonorForm() {
       setError('Enter your full name and an amount greater than zero, with up to two decimal places.');
       return;
     }
-    if (!phone && !email) {
-      setError('Enter a phone number, an email address, or both.');
-      return;
-    }
-    if (!ready) {
-      setError('Submissions will be available soon. Please check back.');
-      return;
-    }
+
     setStatus('sending');
     try {
       const response = await fetch(config.VITE_SUPABASE_URL!.replace(/\/$/, '') + '/rest/v1/donor_intentions', {
@@ -130,7 +123,6 @@ function DonorForm() {
       <section className="legacy-giving-content legacy-giving-success" role="status">
         <h1>Thank you</h1>
         <p>Your giving details have been received.</p>
-        <Link className="legacy-giving-button" to="/legacy-50/give">View bank details</Link>
       </section>
     );
   }
@@ -157,7 +149,6 @@ function DonorForm() {
           <input id="legacy-phone" name="phone" type="tel" autoComplete="tel" maxLength={40} aria-describedby="legacy-contact-help" />
           <label htmlFor="legacy-email">Email address</label>
           <input id="legacy-email" name="email" type="email" autoComplete="email" maxLength={254} aria-describedby="legacy-contact-help" />
-          <p id="legacy-contact-help" className="legacy-field-help">Enter a phone number, an email address, or both.</p>
           <p className="legacy-field-help">We will use these details to record and follow up on your intended gift.</p>
           {error && <p className="legacy-form-error" role="alert">{error}</p>}
           <button className="legacy-giving-button" type="submit" disabled={!ready || status === 'sending'}>
