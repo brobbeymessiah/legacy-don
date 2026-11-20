@@ -1,4 +1,6 @@
-.legacy-giving{min-height:100dvh;background:#080808;color:#faf2e4;padding:1.5rem 1rem 3rem;font-family:system-ui,sans-serif}
+html{background:#080808}
+body{margin:0}
+.legacy-giving{box-sizing:border-box;min-height:100dvh;background:#080808;color:#faf2e4;padding:1.5rem 1rem 3rem;font-family:system-ui,sans-serif}
 .legacy-giving *{box-sizing:border-box}
 .legacy-giving-shell{width:100%;max-width:34rem;margin:0 auto}
 .legacy-home{display:block;width:fit-content;color:#c8bda9;font-size:.875rem;text-decoration:none;margin-bottom:1.5rem}
