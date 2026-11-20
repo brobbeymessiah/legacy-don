@@ -127,7 +127,7 @@ function DonorForm() {
 
   if (status === 'success') {
     return (
-      <section className="legacy-giving-content" role="status">
+      <section className="legacy-giving-content legacy-giving-success" role="status">
         <h1>Thank you</h1>
         <p>Your giving details have been received.</p>
         <Link className="legacy-giving-button" to="/legacy-50/give">View bank details</Link>
