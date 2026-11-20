@@ -1,0 +1,35 @@
+.legacy-giving{min-height:100dvh;background:#080808;color:#faf2e4;padding:1.5rem 1rem 3rem;font-family:system-ui,sans-serif}
+.legacy-giving *{box-sizing:border-box}
+.legacy-giving-shell{width:100%;max-width:34rem;margin:0 auto}
+.legacy-home{display:block;width:fit-content;color:#c8bda9;font-size:.875rem;text-decoration:none;margin-bottom:1.5rem}
+.legacy-home:hover{text-decoration:underline}
+.legacy-giving-logo{display:block;width:100%;height:auto;margin:1rem auto 2rem}
+.legacy-giving-tabs{display:grid;grid-template-columns:1fr 1fr;border:1px solid #66502a;border-radius:.75rem;padding:.25rem;background:#14120e}
+.legacy-giving-tabs a{text-align:center;color:#e3c48d;text-decoration:none;padding:.85rem .4rem;border-radius:.5rem;font-weight:650;font-size:1rem}
+.legacy-giving-tabs a.active{background:#e8bf75;color:#211705}
+.legacy-giving-content{padding-top:2rem}
+.legacy-giving-content h1{font:400 clamp(2rem,7vw,2.75rem)/1.12 Georgia,serif;letter-spacing:-.025em;margin:0 0 .85rem;color:#f4d495}
+.legacy-giving-content>p{margin:0 0 1.75rem;color:#c9c1b5;font-size:1rem;line-height:1.6}
+.legacy-bank-card{background:#16130e;border:1px solid #4f4029;border-radius:1rem;padding:.25rem 1.25rem;margin:0 0 2rem}
+.legacy-bank-card>div{padding:1.1rem 0;border-bottom:1px solid #3d3324}
+.legacy-bank-card>div:last-child{border:0}
+.legacy-bank-card dt{font-size:.875rem;color:#c4b79f}
+.legacy-bank-card dd{margin:.4rem 0 0;min-height:1.5rem;font-size:1.2rem}
+.legacy-copy-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.legacy-copy-row span{overflow-wrap:anywhere}
+.legacy-copy-row button{border:1px solid #756346;border-radius:.4rem;background:#211a10;color:#f4d495;padding:.5rem .75rem;font:600 .875rem/1.4 system-ui,sans-serif;cursor:pointer}
+.legacy-copy-row button:hover{background:#382d1d}
+.legacy-copy-status{color:#c9c1b5;font-size:.875rem}
+.legacy-copy-status:not(:empty){margin-top:.4rem}
+.legacy-giving fieldset{border:0;margin:0;padding:0;min-width:0}
+.legacy-giving label{display:block;font-size:1rem;font-weight:600;margin:1.1rem 0 .5rem}
+.legacy-giving input,.legacy-giving select{display:block;width:100%;min-height:3.25rem;border:1px solid #756346;border-radius:.5rem;background:#14130f;color:#fff4dd;padding:.75rem;font:inherit}
+.legacy-giving select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#e8bf75 50%),linear-gradient(135deg,#e8bf75 50%,transparent 50%);background-position:calc(100% - 19px) 50%,calc(100% - 14px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:2rem}
+.legacy-amount-row{display:grid;grid-template-columns:minmax(0,1fr) 6rem;gap:.75rem}
+.legacy-field-help{color:#c9c1b5;font-size:.875rem;line-height:1.6;margin:.75rem 0}
+.legacy-giving-button{display:block;width:100%;border:0;border-radius:.6rem;padding:1rem .75rem;margin-top:1.75rem;background:#e8bf75;color:#211705;font:700 1rem/1.4 system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.legacy-giving-button:hover{background:#f8d99d}
+.legacy-giving-button:disabled{opacity:.55;cursor:not-allowed}
+.legacy-giving :focus-visible{outline:3px solid #ffe5ac;outline-offset:4px}
+.legacy-form-error{color:#ffb7a8;font-size:1rem;line-height:1.5}
+@media(min-width:700px){.legacy-giving{padding-top:2.5rem}.legacy-giving-shell{padding:1.5rem 2rem 2.5rem;border:1px solid #382d1d;border-radius:1.5rem;background:#0b0b0a}}
